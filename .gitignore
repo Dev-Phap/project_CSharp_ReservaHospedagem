@@ -1,0 +1,38 @@
+## Visual Studio - Build e Binários
+[Bb]in/
+[Oo]bj/
+[Aa]rm/
+[Aa]rm64/
+[Xx]64/
+[Xx]86/
+
+## Visual Studio - Pastas de Cache e Configuração
+.vs/
+.vsconfig
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+packages/
+*.nuget.props
+*.nuget.targets
+# Se usar o novo formato (SDK-style), as pastas bin/obj já cobrem o NuGet local
+
+## Publicação (Publish)
+*.publishsettings
+[Pp]ublish/
+
+## Testes e Relatórios
+TestResults/
+*.sequenced.csv
+*.trx
+
+## Arquivos de Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Logs
+*.log
